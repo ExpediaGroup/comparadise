@@ -2,8 +2,8 @@
   "name": "frontend",
   "private": true,
   "scripts": {
-    "cypress:open": "cypress open --component --browser chrome",
-    "test": "cypress run --component --browser chrome",
-    "test:e2e": "cypress run --e2e --browser chrome"
+    "cypress:open": "cypress open --component",
+    "test": "cypress run --component",
+    "test:e2e": "cypress run --e2e"
   }
 }
