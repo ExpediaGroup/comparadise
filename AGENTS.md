@@ -42,13 +42,9 @@ bun tsc               # TypeScript type check
 
 ## Action Build
 
-The GitHub Action runs from compiled output. After changing files in `action/src/`, rebuild:
+Do not commit generated `action/dist/` changes. Pull request checks build the action from source, and semantic-release commits the generated files when publishing.
 
-```bash
-bunx nx build action
-```
-
-Commit the updated `action/dist/` files — CI will fail if they are out of sync with source.
+Run `bunx nx build action` locally only when needed for debugging.
 
 ## Testing: No `mock.module`
 

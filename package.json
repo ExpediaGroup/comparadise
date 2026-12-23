@@ -10,7 +10,6 @@
     "cypress": "16.1.0",
     "eslint": "10.11.0",
     "eslint-plugin-react": "7.37.5",
-    "husky": "9.1.7",
     "nx": "23.2.1",
     "prettier": "3.9.8",
     "prettier-plugin-tailwindcss": "0.8.1",
@@ -22,8 +21,7 @@
     "docker": "docker build . --tag comparadise && docker compose up -d",
     "format": "prettier --write .",
     "format-check": "prettier --check .",
-    "lint": "eslint .",
-    "prepare": "husky"
+    "lint": "eslint ."
   },
   "nx": {},
   "workspaces": [

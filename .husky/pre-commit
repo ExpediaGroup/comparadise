@@ -1,4 +1,0 @@
-bun tsc
-bun lint
-bun format
-git add .
