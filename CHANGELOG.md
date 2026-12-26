@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.49.2](https://github.com/ExpediaGroup/comparadise/compare/v1.49.1...v1.49.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **repo:** restore publish workflow filename ([#832](https://github.com/ExpediaGroup/comparadise/issues/832)) ([0eb62ef](https://github.com/ExpediaGroup/comparadise/commit/0eb62ef13dd24269f4907b02803cd9e737a21248))
+
 ## [1.49.1](https://github.com/ExpediaGroup/comparadise/compare/v1.49.0...v1.49.1) (2026-12-26)
 
 ### Bug Fixes
