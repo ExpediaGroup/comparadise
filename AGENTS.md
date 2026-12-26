@@ -43,7 +43,7 @@ bun tsc               # TypeScript type check
 
 ## Action Build
 
-Do not commit generated `action/dist/` changes. Pull request checks build the action from source, and semantic-release commits the generated files when publishing.
+Do not commit generated `action/dist/` changes. Pull request checks build the action from source, and release-please includes the generated files in release pull requests.
 
 Run `bunx nx build action` locally only when needed for debugging.
 
