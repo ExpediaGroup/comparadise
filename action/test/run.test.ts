@@ -1353,7 +1353,10 @@ describe('s3-operations', () => {
       await uploadAllImages('abc123', deps);
 
       expect(jimpReadMock).toHaveBeenCalled();
-      expect(jimpImageMock.resize).toHaveBeenCalledWith({ w: 200 });
+      expect(jimpImageMock.resize).toHaveBeenCalledWith({
+        w: 200,
+        premultiplyAlpha: true
+      });
       expect(putObjectMock).toHaveBeenCalledWith(
         expect.objectContaining({ Body: Buffer.from('resized-image') })
       );
@@ -1366,7 +1369,10 @@ describe('s3-operations', () => {
       const { uploadAllImages } = await getS3Operations();
       await uploadAllImages('abc123', deps);
 
-      expect(jimpImageMock.resize).toHaveBeenCalledWith({ h: 150 });
+      expect(jimpImageMock.resize).toHaveBeenCalledWith({
+        h: 150,
+        premultiplyAlpha: true
+      });
     });
 
     it('should resize to fit within bounds when both resize-width and resize-height are set', async () => {
@@ -1376,7 +1382,11 @@ describe('s3-operations', () => {
       const { uploadAllImages } = await getS3Operations();
       await uploadAllImages('abc123', deps);
 
-      expect(jimpImageMock.resize).toHaveBeenCalledWith({ w: 200, h: 150 });
+      expect(jimpImageMock.resize).toHaveBeenCalledWith({
+        w: 200,
+        h: 150,
+        premultiplyAlpha: true
+      });
     });
   });
 
@@ -1483,7 +1493,10 @@ describe('s3-operations', () => {
       await uploadBaseImages(['path/to/screenshots/component/new.png'], deps);
 
       expect(jimpReadMock).toHaveBeenCalled();
-      expect(jimpImageMock.resize).toHaveBeenCalledWith({ w: 300 });
+      expect(jimpImageMock.resize).toHaveBeenCalledWith({
+        w: 300,
+        premultiplyAlpha: true
+      });
       expect(putObjectMock).toHaveBeenCalledWith(
         expect.objectContaining({ Body: Buffer.from('resized-image') })
       );
