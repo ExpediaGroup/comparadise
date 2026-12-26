@@ -1,5 +1,9 @@
 {
-  "plugins": ["@nx/js/typescript"],
+  "pluginsConfig": {
+    "@nx/js": {
+      "analyzeSourceFiles": false
+    }
+  },
   "parallel": 5,
   "targetDefaults": {
     "build": {
