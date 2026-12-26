@@ -22,12 +22,13 @@ export async function resizeImageIfNeeded(
     const scale = Math.min(width / image.width, height / image.height, 1);
     image.resize({
       w: Math.round(image.width * scale),
-      h: Math.round(image.height * scale)
+      h: Math.round(image.height * scale),
+      premultiplyAlpha: true
     });
   } else if (width) {
-    image.resize({ w: width });
+    image.resize({ w: width, premultiplyAlpha: true });
   } else if (height) {
-    image.resize({ h: height });
+    image.resize({ h: height, premultiplyAlpha: true });
   }
 
   return image.getBuffer('image/png');
