@@ -27,14 +27,15 @@ Run only the tests relevant to your changes. Do not run E2E tests or start the a
 Fix lint and format issues before committing.
 
 ```bash
-bun lint              # ESLint (TypeScript + React rules)
+bun lint              # Oxlint with tsrs type-aware linting and fixes
+bun lint-check        # Oxlint with tsrs type-aware linting
 bun format-check      # Prettier
 bun tsc               # TypeScript type check
 ```
 
 ## Code Conventions
 
-- TypeScript everywhere; strict mode is on via `typescript-eslint`
+- TypeScript everywhere; strict mode is enabled in `tsconfig.json`
 - React components live in `app/frontend/`
 - Backend tRPC routes live in `app/backend/src/`
 - Shared constants (S3 directory names, image names, etc.) go in `shared/constants.ts`
@@ -42,13 +43,9 @@ bun tsc               # TypeScript type check
 
 ## Action Build
 
-The GitHub Action runs from compiled output. After changing files in `action/src/`, rebuild:
+Do not commit generated `action/dist/` changes. Pull request checks build the action from source, and release-please includes the generated files in release pull requests.
 
-```bash
-bunx nx build action
-```
-
-Commit the updated `action/dist/` files — CI will fail if they are out of sync with source.
+Run `bunx nx build action` locally only when needed for debugging.
 
 ## Testing: No `mock.module`
 
