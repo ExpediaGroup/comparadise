@@ -7,7 +7,7 @@
     "@actions/github": "9.1.1",
     "@aws-sdk/client-s3": "3.1137.0",
     "bluebird": "3.7.2",
-    "glob": "14.0.4",
+    "glob": "15.0.17",
     "jimp": "1.6.1"
   },
   "devDependencies": {
