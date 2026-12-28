@@ -2,7 +2,7 @@
   "name": "shared",
   "private": true,
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1137.0",
+    "@aws-sdk/client-s3": "3.1197.0",
     "pixelmatch": "8.0.0",
     "pngjs": "7.0.0"
   },
