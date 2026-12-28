@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.2
+FROM oven/bun:1.5.0
 WORKDIR /workspace
 
 RUN useradd -ms /bin/sh admin
